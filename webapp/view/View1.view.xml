@@ -1,0 +1,7 @@
+<mvc:View xmlns:smarttable="sap.ui.comp.smarttable" controllerName="student.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <smarttable:SmartTable entitySet="Students" enableAutoBinding="true" initiallyVisibleFields="ID" tableType="ResponsiveTable"/>
+    </Page>
+</mvc:View>
